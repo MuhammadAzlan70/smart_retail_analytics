@@ -1,10 +1,10 @@
-<img width="1910" height="822" alt="Screenshot 2026-05-15 104324" src="https://github.com/user-attachments/assets/b5f9d82d-8ba9-4c67-8114-8e5a161753d1" />
-<img width="1919" height="814" alt="Screenshot 2026-05-15 104313" src="https://github.com/user-attachments/assets/ab2640db-a3d5-4a10-95c9-213d30b284f4" />
-<img width="1914" height="825" alt="Screenshot 2026-05-15 104259" src="https://github.com/user-attachments/assets/90611b55-e928-4c92-b382-dbb682b87b36" />
-<img width="1892" height="811" alt="Screenshot 2026-05-15 104243" src="https://github.com/user-attachments/assets/cd0187cc-04ff-417e-91e6-82f7e6f1428a" />
-<img width="1896" height="826" alt="Screenshot 2026-05-15 104234" src="https://github.com/user-attachments/assets/8825942e-6762-4bdf-9fef-7706e713d47a" />
-<img width="1905" height="826" alt="Screenshot 2026-05-15 104221" src="https://github.com/user-attachments/assets/33cc7c35-59a1-4f0e-88b7-78dad0189a41" />
-<img width="1892" height="832" alt="Screenshot 2026-05-15 104202" src="https://github.com/user-attachments/assets/8b333e09-e99e-478b-a510-3eb76353c5c6" />
+<img width="1910" height="822" alt="Screenshot 2026-05-15 104324" src="https://github.com/user-attachments/assets/dd94a44d-74fd-45dc-8411-af023e58eb29" />
+<img width="1919" height="814" alt="Screenshot 2026-05-15 104313" src="https://github.com/user-attachments/assets/4f38ef61-5081-4ad7-bb5c-4f514d1f6c9f" />
+<img width="1914" height="825" alt="Screenshot 2026-05-15 104259" src="https://github.com/user-attachments/assets/dca69ded-8bbd-46f2-9a55-da25ef68d3cb" />
+<img width="1892" height="811" alt="Screenshot 2026-05-15 104243" src="https://github.com/user-attachments/assets/b9f9d0d6-fa7f-49d9-b432-8ee117ff56c0" />
+<img width="1896" height="826" alt="Screenshot 2026-05-15 104234" src="https://github.com/user-attachments/assets/291fbe11-85f4-4915-babc-2f312fc61ac1" />
+<img width="1905" height="826" alt="Screenshot 2026-05-15 104221" src="https://github.com/user-attachments/assets/dc741e23-33bc-41d7-88c1-c71474bdb151" />
+<img width="1892" height="832" alt="Screenshot 2026-05-15 104202" src="https://github.com/user-attachments/assets/1c409333-cd8b-4dcb-baa1-4c61037d6fa0" />
 # 🛒 Smart Retail Analytics Dashboard
 
 A comprehensive retail analytics web application that performs customer segmentation, market basket analysis, and predictive classification on transactional retail data.
